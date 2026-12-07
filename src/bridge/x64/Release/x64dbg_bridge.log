@@ -1,0 +1,24 @@
+﻿  bridgemain.cpp
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1256,38): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1281,57): warning C4312: “类型强制转换”: 从“DWORD”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1286,57): warning C4312: “类型强制转换”: 从“DWORD”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1545,15): warning C4311: “<function-style-cast>”: 从“void *”到“int”的指针截断
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1545,15): warning C4302: “<function-style-cast>”: 从“void *”到“int”截断
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1574,67): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1574,79): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1748,41): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1753,47): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1758,50): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1763,44): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1768,50): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1773,41): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1778,47): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1783,49): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1841,48): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1856,50): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\bridgemain.cpp(1867,38): warning C4312: “类型强制转换”: 从“int”转换到更大的“void *”
+  _global.cpp
+  正在生成代码...
+  bridgemain_checker.c
+    正在创建库 C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\..\..\bin\x64\x64bridge.lib 和对象 C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\src\bridge\..\..\bin\x64\x64bridge.exp
+  x64dbg_bridge.vcxproj -> C:\Users\86155\Desktop\杂物源码类\x64dbg-79830fd09383b9d76b8a742e47bdd08dce8bc356\bin\x64\x64bridge.dll
